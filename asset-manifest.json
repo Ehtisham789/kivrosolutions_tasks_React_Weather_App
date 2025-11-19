@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/kivrosolutions_tasks_React_Weather_App/static/css/main.a996d60a.css",
+    "main.js": "/kivrosolutions_tasks_React_Weather_App/static/js/main.5de95396.js",
+    "static/js/453.224c0903.chunk.js": "/kivrosolutions_tasks_React_Weather_App/static/js/453.224c0903.chunk.js",
+    "index.html": "/kivrosolutions_tasks_React_Weather_App/index.html",
+    "main.a996d60a.css.map": "/kivrosolutions_tasks_React_Weather_App/static/css/main.a996d60a.css.map",
+    "main.5de95396.js.map": "/kivrosolutions_tasks_React_Weather_App/static/js/main.5de95396.js.map",
+    "453.224c0903.chunk.js.map": "/kivrosolutions_tasks_React_Weather_App/static/js/453.224c0903.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a996d60a.css",
+    "static/js/main.5de95396.js"
+  ]
+}
