@@ -18,7 +18,7 @@ The goal of this task was to create a fully functional, user friendly weather da
 ### Key Features Implemented:
 
   * **Location Search:** Users can search for weather information by **entering a city name** into an input field.
-  * **API Integration:** The application communicates with a **third-party weather API** (e.g., OpenWeatherMap) to retrieve **current weather conditions**.
+  * **API Integration:** The application communicates with a **third party weather API** (e.g., OpenWeatherMap) to retrieve **current weather conditions**.
   * **Dynamic Display:** The UI updates dynamically to show critical information, including:
       * **Temperature** (in Celsius or Fahrenheit).
       * **Location/City Name**.
