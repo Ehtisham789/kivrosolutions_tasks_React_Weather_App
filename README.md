@@ -1,19 +1,19 @@
 ## Introduction: React Weather Application Task
 
-This repository, **kivrosolutions\_tasks\_React\_Weather\_App**, contains the solution for a front-end development task focusing on **modern web application development** using the **React** framework.
+This repository, **kivrosolutions\_tasks\_React\_Weather\_App**, contains the solution for a front end development task focusing on **modern web application development** using the **React** framework.
 
 The project is an interactive **Weather Application** designed to demonstrate proficiency in:
 
-  * **Component-Based Architecture:** Structuring a complex UI into reusable React components.
+  * **Component Based Architecture:** Structuring a complex UI into reusable React components.
   * **State Management:** Handling application state using React Hooks (e.g., `useState`, `useEffect`).
-  * **External API Integration:** Fetching and displaying real-time data from an external service.
+  * **External API Integration:** Fetching and displaying real time data from an external service.
   * **Asynchronous Data Handling:** Managing data fetching lifecycle and loading states.
 
 -----
 
 ## Task Description: Building the Interactive Weather App
 
-The goal of this task was to create a fully functional, user-friendly weather dashboard capable of fetching and displaying weather information for various locations.
+The goal of this task was to create a fully functional, user friendly weather dashboard capable of fetching and displaying weather information for various locations.
 
 ### Key Features Implemented:
 
@@ -24,8 +24,8 @@ The goal of this task was to create a fully functional, user-friendly weather da
       * **Location/City Name**.
       * **Weather Condition** (e.g., sunny, cloudy, rain).
       * **Humidity and Wind Speed**.
-  * **Error Handling:** Implemented logic to handle API errors and display **user-friendly messages** (e.g., "City not found").
-  * **Responsive Design:** The application's layout is optimized for viewing on different screen sizes (desktop, tablet, and mobile).
+  * **Error Handling:** Implemented logic to handle API errors and display **user friendly messages** (e.g., "City not found").
+  * **Responsive Design:** The application layout is optimized for viewing on different screen sizes (desktop, tablet, and mobile).
 
 ### Technology Stack:
 
@@ -33,8 +33,8 @@ The goal of this task was to create a fully functional, user-friendly weather da
 | :--- | :--- | :--- |
 | **Framework** | **React** (with functional components) | UI Development and Component Structure |
 | **State Management** | **React Hooks** (`useState`, `useEffect`) | Managing local component and application data |
-| **Styling** | **CSS** (or a CSS-in-JS library) | Styling and layout (including responsiveness) |
-| **Data Fetching** | **JavaScript's `fetch` API** or **Axios** | Handling asynchronous API requests |
+| **Styling** | **CSS** (or a CSS in JS library) | Styling and layout (including responsiveness) |
+| **Data Fetching** | **JavaScript `fetch` API** | Handling asynchronous API requests |
 | **Deployment** | **GitHub Pages** (using `gh-pages`) | Hosting the static React build |
 
 | Detail | Value |
