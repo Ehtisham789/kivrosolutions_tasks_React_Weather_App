@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+## Introduction: React Weather Application Task
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This repository, **kivrosolutions\_tasks\_React\_Weather\_App**, contains the solution for a front-end development task focusing on **modern web application development** using the **React** framework.
 
-## Available Scripts
+The project is an interactive **Weather Application** designed to demonstrate proficiency in:
 
-In the project directory, you can run:
+  * **Component-Based Architecture:** Structuring a complex UI into reusable React components.
+  * **State Management:** Handling application state using React Hooks (e.g., `useState`, `useEffect`).
+  * **External API Integration:** Fetching and displaying real-time data from an external service.
+  * **Asynchronous Data Handling:** Managing data fetching lifecycle and loading states.
 
-### `npm start`
+-----
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Task Description: Building the Interactive Weather App
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The goal of this task was to create a fully functional, user-friendly weather dashboard capable of fetching and displaying weather information for various locations.
 
-### `npm test`
+### Key Features Implemented:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+  * **Location Search:** Users can search for weather information by **entering a city name** into an input field.
+  * **API Integration:** The application communicates with a **third-party weather API** (e.g., OpenWeatherMap) to retrieve **current weather conditions**.
+  * **Dynamic Display:** The UI updates dynamically to show critical information, including:
+      * **Temperature** (in Celsius or Fahrenheit).
+      * **Location/City Name**.
+      * **Weather Condition** (e.g., sunny, cloudy, rain).
+      * **Humidity and Wind Speed**.
+  * **Error Handling:** Implemented logic to handle API errors and display **user-friendly messages** (e.g., "City not found").
+  * **Responsive Design:** The application's layout is optimized for viewing on different screen sizes (desktop, tablet, and mobile).
 
-### `npm run build`
+### Technology Stack:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Category | Technology | Purpose |
+| :--- | :--- | :--- |
+| **Framework** | **React** (with functional components) | UI Development and Component Structure |
+| **State Management** | **React Hooks** (`useState`, `useEffect`) | Managing local component and application data |
+| **Styling** | **CSS** (or a CSS-in-JS library) | Styling and layout (including responsiveness) |
+| **Data Fetching** | **JavaScript's `fetch` API** or **Axios** | Handling asynchronous API requests |
+| **Deployment** | **GitHub Pages** (using `gh-pages`) | Hosting the static React build |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Detail | Value |
+| :--- | :--- |
+| **Live Deployment** | [View Live React Weather App](https://ehtisham789.github.io/kivrosolutions_tasks_React_Weather_App/) |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+-----
 
-### `npm run eject`
+## Installation and Setup
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+To run this React application locally, follow these steps:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/Ehtisham789/kivrosolutions_tasks_React_Weather_App.git
+    ```
+2.  **Navigate to the project directory:**
+    ```bash
+    cd kivrosolutions_tasks_React_Weather_App
+    ```
+3.  **Install dependencies:**
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
+4.  **Add API Key:** You must add your **API Key** for the weather service (e.g., OpenWeatherMap) by creating a `.env` file in the root directory and setting the necessary variable (e.g., `REACT_APP_WEATHER_API_KEY=YOUR_KEY_HERE`).
+5.  **Start the application:**
+    ```bash
+    npm start
+    # or
+    yarn start
+    ```
+    The app should open automatically in your browser at `http://localhost:3000`.
